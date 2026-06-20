@@ -1,0 +1,143 @@
+.hero-banner {
+  padding-bottom: 20px;
+}
+
+.hero-banner-photo {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 21 / 8;
+}
+
+.hero-banner-photo .photo-slot {
+  min-height: 0;
+  border-radius: var(--radius-lg);
+}
+
+.ways-section {
+  padding: 20px 0 90px;
+}
+
+.ways-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.way-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  padding: 32px 28px;
+}
+
+.way-icon {
+  margin-bottom: 16px;
+}
+
+.way-card .program-code {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-coral);
+  background: rgba(240, 101, 79, 0.1);
+  padding: 5px 11px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.way-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.way-card p {
+  font-size: 0.95rem;
+  color: rgba(26, 20, 16, 0.7);
+  margin-bottom: 14px;
+}
+
+.way-action {
+  font-weight: 600;
+  color: var(--color-indigo);
+  font-size: 0.9rem !important;
+}
+
+.donate-section {
+  background: var(--color-paper-dim);
+  padding: 90px 0;
+}
+
+.donate-card {
+  background: var(--color-indigo);
+  border-radius: var(--radius-lg);
+  padding: 56px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+}
+
+.donate-card-text .eyebrow {
+  color: var(--color-marigold);
+}
+
+.donate-card-text h2 {
+  color: var(--color-paper);
+  font-size: 1.8rem;
+  margin: 14px 0 16px;
+}
+
+.donate-note {
+  color: rgba(251, 246, 234, 0.72);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.donate-details {
+  background: rgba(251, 246, 234, 0.06);
+  border: 1px solid rgba(251, 246, 234, 0.16);
+  border-radius: var(--radius-md);
+  padding: 28px;
+}
+
+.donate-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(251, 246, 234, 0.14);
+}
+
+.donate-row:last-of-type {
+  border-bottom: none;
+}
+
+.donate-label {
+  font-size: 0.85rem;
+  color: rgba(251, 246, 234, 0.6);
+}
+
+.donate-value {
+  font-weight: 600;
+  color: var(--color-paper);
+  font-family: var(--font-display);
+}
+
+.donate-footnote {
+  margin-top: 18px;
+  font-size: 0.85rem;
+  color: rgba(251, 246, 234, 0.6);
+  line-height: 1.6;
+}
+
+@media (max-width: 860px) {
+  .ways-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .donate-card {
+    grid-template-columns: 1fr;
+    padding: 36px 28px;
+  }
+}
