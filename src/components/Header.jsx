@@ -30,12 +30,7 @@ export default function Header() {
       <div className="container header-inner">
         <Link to="/" className="logo" aria-label="ABC Kids Foundation home">
           <span className="logo-mark" aria-hidden="true">
-            <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
-              <circle cx="17" cy="17" r="16" stroke="var(--color-indigo)" strokeWidth="2" />
-              <path d="M11 19c1.5 2.5 3.5 4 6 4s4.5-1.5 6-4" stroke="var(--color-coral)" strokeWidth="2" strokeLinecap="round" />
-              <circle cx="13" cy="13" r="1.6" fill="var(--color-indigo)" />
-              <circle cx="21" cy="13" r="1.6" fill="var(--color-indigo)" />
-            </svg>
+            <img src="/logo-icon.png" alt="" width="42" height="31" />
           </span>
           <span className="logo-text">
             <span className="logo-title">ABC Kids</span>

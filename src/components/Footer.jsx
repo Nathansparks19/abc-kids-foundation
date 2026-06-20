@@ -9,6 +9,7 @@ export default function Footer() {
       <div className="container footer-inner">
         <div className="footer-top">
           <div className="footer-brand">
+            <img src="/logo-icon.png" alt="ABC Kids Foundation" className="footer-logo-icon" width="56" height="41" />
             <span className="footer-logo">ABC Kids Foundation</span>
             <p className="footer-tag">Advocates for Better Care</p>
             <p className="footer-desc">
