@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import PhotoSlot from '../components/PhotoSlot';
 import './Contact.css';
 
 export default function Contact() {
@@ -38,7 +37,7 @@ export default function Contact() {
         <div className="container contact-grid">
           <div className="contact-info">
             <div className="contact-photo">
-              <PhotoSlot label="Photo: the team or office" variant="tint-sage" scene="community" />
+              <img src="/photos/contact.jpg" alt="ABC Kids Foundation team and community" />
             </div>
             <div className="contact-info-block">
               <h3>Email</h3>

@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import PhotoSlot from '../components/PhotoSlot';
 import './Home.css';
 
 const PROGRAMS_PREVIEW = [
@@ -7,22 +6,22 @@ const PROGRAMS_PREVIEW = [
     code: 'File No. 01',
     title: 'Child Education & Care',
     desc: 'School fees, books, and support for children whose families are struggling to provide.',
-    tint: 'tint-coral',
-    scene: 'learning',
+    photo: '/photos/program-education.jpg',
+    alt: 'Children at an ABC Kids Foundation education event',
   },
   {
     code: 'File No. 02',
     title: 'Widow Support',
     desc: 'Practical and financial support to help widows rebuild stability for themselves and their families.',
-    tint: 'tint-sage',
-    scene: 'care',
+    photo: '/photos/program-widow.jpg',
+    alt: 'Women and children receiving support from ABC Kids Foundation',
   },
   {
     code: 'File No. 03',
     title: 'Health & Welfare',
     desc: 'Medical support and basic welfare assistance for individuals and families facing hardship.',
-    tint: '',
-    scene: 'community',
+    photo: '/photos/program-health.jpg',
+    alt: 'ABC Kids Foundation community health and welfare outreach',
   },
 ];
 
@@ -53,7 +52,11 @@ export default function Home() {
             </div>
           </div>
           <div className="hero-photo">
-            <PhotoSlot label="Photo: families and children we work with" tall scene="family" />
+            <img
+              src="/photos/hero.jpg"
+              alt="ABC Kids Foundation community gathering"
+              className="hero-img"
+            />
             <div className="hero-photo-tag">
               <span className="hero-photo-tag-label hero-photo-tag-label--main">Every case, followed through.</span>
             </div>
@@ -64,7 +67,11 @@ export default function Home() {
       <section className="intro">
         <div className="container intro-inner">
           <div className="intro-photo">
-            <PhotoSlot label="Photo: a foundation visit or outreach moment" variant="tint-sage" scene="hands" />
+            <img
+              src="/photos/intro.jpg"
+              alt="ABC Kids Foundation community outreach"
+              className="intro-img"
+            />
           </div>
           <div className="intro-text">
             <p className="eyebrow">Why we exist</p>
@@ -91,7 +98,7 @@ export default function Home() {
             {PROGRAMS_PREVIEW.map((p) => (
               <div className="program-card" key={p.title}>
                 <div className="program-card-photo">
-                  <PhotoSlot variant={p.tint} scene={p.scene} />
+                  <img src={p.photo} alt={p.alt} />
                 </div>
                 <div className="program-card-body">
                   <span className="program-code">{p.code}</span>

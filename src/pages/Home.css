@@ -55,8 +55,12 @@
   overflow: visible;
 }
 
-.hero-photo .photo-slot {
+.hero-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
   border-radius: var(--radius-lg);
+  display: block;
 }
 
 .hero-photo-tag {
@@ -97,8 +101,11 @@
   aspect-ratio: 4 / 4.4;
 }
 
-.intro-photo .photo-slot {
-  border-radius: var(--radius-lg);
+.intro-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .intro-text h2 {
@@ -155,11 +162,19 @@
 
 .program-card-photo {
   aspect-ratio: 16 / 10;
+  overflow: hidden;
 }
 
-.program-card-photo .photo-slot {
-  min-height: 0;
-  border-radius: 0;
+.program-card-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.program-card:hover .program-card-photo img {
+  transform: scale(1.04);
 }
 
 .program-card-body {

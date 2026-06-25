@@ -1,4 +1,3 @@
-import PhotoSlot from '../components/PhotoSlot';
 import './GetInvolved.css';
 
 const WAYS = [
@@ -44,7 +43,7 @@ export default function GetInvolved() {
       <section className="hero-banner">
         <div className="container">
           <div className="hero-banner-photo">
-            <PhotoSlot label="Photo: volunteers or a giving moment" variant="tint-coral" scene="hands" />
+            <img src="/photos/get-involved.jpg" alt="ABC Kids Foundation volunteers and community outreach" />
           </div>
         </div>
       </section>

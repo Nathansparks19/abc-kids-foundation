@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import PhotoSlot from '../components/PhotoSlot';
 import './Programs.css';
 
 const PROGRAMS = [
@@ -12,8 +11,8 @@ const PROGRAMS = [
       'After-school tutoring for children who have fallen behind',
       'Scholarships for standout students who need a path forward',
     ],
-    tint: 'tint-coral',
-    scene: 'learning',
+    photo: '/photos/program-education.jpg',
+    alt: 'Children at an ABC Kids Foundation education event',
   },
   {
     code: 'File No. 02',
@@ -24,8 +23,8 @@ const PROGRAMS = [
       'Skills training and small business support toward steady income',
       'Ongoing check-ins so no widow is left to manage alone',
     ],
-    tint: 'tint-sage',
-    scene: 'care',
+    photo: '/photos/program-widow.jpg',
+    alt: 'Women and families receiving support',
   },
   {
     code: 'File No. 03',
@@ -36,8 +35,8 @@ const PROGRAMS = [
       'Medical referrals and follow-up for ongoing health needs',
       'Food and welfare support for families in crisis',
     ],
-    tint: 'tint-indigo',
-    scene: 'hands',
+    photo: '/photos/program-health.jpg',
+    alt: 'ABC Kids Foundation community health outreach',
   },
   {
     code: 'File No. 04',
@@ -48,8 +47,8 @@ const PROGRAMS = [
       'Community education and advocacy on issues affecting vulnerable groups',
       'Referrals and follow-up to connect people with the right help',
     ],
-    tint: '',
-    scene: 'community',
+    photo: '/photos/program-community.jpg',
+    alt: 'ABC Kids Foundation emergency and community support',
   },
 ];
 
@@ -75,7 +74,7 @@ export default function Programs() {
           {PROGRAMS.map((program, i) => (
             <article className={`program-row ${i % 2 === 1 ? 'program-row--reverse' : ''}`} key={program.title}>
               <div className="program-row-photo">
-                <PhotoSlot label={`Photo: ${program.title}`} variant={program.tint} scene={program.scene} />
+                <img src={program.photo} alt={program.alt} />
               </div>
               <div className="program-row-content">
                 <span className="program-code">{program.code}</span>

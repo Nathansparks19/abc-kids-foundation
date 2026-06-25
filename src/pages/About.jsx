@@ -1,4 +1,3 @@
-import PhotoSlot from '../components/PhotoSlot';
 import './About.css';
 
 const VALUES = [
@@ -40,7 +39,7 @@ export default function About() {
       <section className="hero-banner">
         <div className="container">
           <div className="hero-banner-photo">
-            <PhotoSlot label="Photo: the foundation's community, wide shot" variant="tint-coral" scene="community" />
+            <img src="/photos/about-banner.jpg" alt="ABC Kids Foundation community event" />
           </div>
         </div>
       </section>
@@ -62,9 +61,7 @@ export default function About() {
               clearer it became that children weren't the only ones falling
               through the cracks. Widows raising families alone, with no
               one checking in. Elderly neighbors with no support system.
-              Families one bad month away from crisis. The same care a
-              child needs — to be seen, followed up with, and not
-              forgotten — is care anyone in genuine need deserves.
+              Families one bad month away from crisis.
             </p>
             <p>
               So the name stayed, because it's where we started and what we
@@ -76,7 +73,7 @@ export default function About() {
           </div>
           <div className="story-side">
             <div className="story-photo">
-              <PhotoSlot label="Photo: founder or team in the field" variant="tint-sage" scene="hands" />
+              <img src="/photos/about-story.jpg" alt="ABC Kids Foundation outreach" />
             </div>
             <div className="story-pillquote">
               <p>"You don't fix what you refuse to see."</p>
